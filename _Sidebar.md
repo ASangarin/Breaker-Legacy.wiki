@@ -11,7 +11,7 @@
 * [World](https://github.com/ASangarin/Breaker/wiki/World-State)  
 [**External Plugin States**](https://github.com/ASangarin/Breaker/wiki/States#list-of-states-from-external-plugins)
 * **MMOItems -** [MMOItem](https://github.com/ASangarin/Breaker/wiki/MMOItem-State)
-* **MMOCore -** [World](https://github.com/ASangarin/Breaker/wiki/Profession-State) | [Class](https://github.com/ASangarin/Breaker/wiki/Class-State) | [Resource](https://github.com/ASangarin/Breaker/wiki/Resource-State)
+* **MMOCore -** [Profession](https://github.com/ASangarin/Breaker/wiki/Profession-State) | [Class](https://github.com/ASangarin/Breaker/wiki/Class-State) | [Resource](https://github.com/ASangarin/Breaker/wiki/Resource-State)
 * **WorldGuard -** [Region](https://github.com/ASangarin/Breaker/wiki/Region-State)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
 * [Command](https://github.com/ASangarin/Breaker/wiki/Command-Trigger) | [Fire](https://github.com/ASangarin/Breaker/wiki/Fire-Trigger) | [Potion](https://github.com/ASangarin/Breaker/wiki/Potion-Trigger)  
