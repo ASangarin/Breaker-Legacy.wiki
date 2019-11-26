@@ -6,8 +6,8 @@ Activates state if player is using an item with given enchantment.
 Config Arg. | Description
 ------------ | -------------
 `hardness` | The hardness to subtract from `max-hardness`
-`enchantment` | The enchantment id to look for (check link for a list of ids)
+`enchantment` | The enchantment id to look for (uses same ids as the `/enchant` command)
 `level` | (Optional) Minimum level needed for the state to activate
 
 **Enchantment Names**  
-https://mineblocks.com/1/wiki/?title=Enchanting#Commands
+https://www.digminecraft.com/lists/enchantment_list_pc.php
