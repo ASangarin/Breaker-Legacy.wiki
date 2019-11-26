@@ -4,11 +4,11 @@ See [Configuration](https://github.com/ASangarin/Breaker/wiki/Configuration#brea
 ## List of Trigger Types
 Type Name | Description
 ------------ | -------------
-on-start | Runs when starting to break a block
-on-mine | Runs TEN times during the player breaking the block
-on-abort | Runs when the player stops breaking a block
-on-finish | Runs when the player successfully breaks the block
-on-stop | A mix of `on-abort` and `on-finish`
+`on-start` | Runs when starting to break a block
+`on-mine` | Runs TEN times during the player breaking the block
+`on-abort` | Runs when the player stops breaking a block
+`on-finish` | Runs when the player successfully breaks the block
+`on-stop` | A mix of `on-abort` and `on-finish`
 
 ## List of Triggers
 Config Name | Description
