@@ -1,5 +1,5 @@
 ## List of States
-Configuration Name | Description
+Config Name | Description
 ------------ | -------------
 enchant | Activates if current item has minimum level of given enchantment
 experience | Activates if the player has enough total EXP or levels.
@@ -14,15 +14,15 @@ world | Activates if the current world name corresponds to given world name
 
 ## List of States from External Plugins
 ### List of States (MMOItems)
-Configuration Name | Description
+Config Name | Description
 ------------ | -------------
 mmoitem | Activates if current item corresponds to given MMOItem or stat
 ### List of States (MMOCore)
-Configuration Name | Description
+Config Name | Description
 ------------ | -------------
 profession | Activates if players profession level meets the given level
 resource | Activates if players mana/stamina/stellium is above given value
 ### List of States (WorldGuard)
-Configuration Name | Description
+Config Name | Description
 ------------ | -------------
 region | Activates if block is in given region
