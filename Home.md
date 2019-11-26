@@ -11,7 +11,7 @@ Breaker is a simple, yet powerful premium plugin (8€) which lets you set block
 - [Configuration](https://github.com/ASangarin/Breaker/wiki/Configuration)
 - [States](https://github.com/ASangarin/Breaker/wiki/States)
 - [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
-- [Important Information](https://github.com/ASangarin/Breaker/wiki/Important_Information)
+- [Important Information](https://github.com/ASangarin/Breaker/wiki/Important-Information)
 - [API](https://github.com/ASangarin/Breaker/wiki/API)
 ### Quick Links:
 - [Spigot Page](https://www.spigotmc.org/resources/breaker/)
