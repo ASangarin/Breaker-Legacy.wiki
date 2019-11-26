@@ -2,7 +2,7 @@
 ### [Getting started](https://github.com/ASangarin/Breaker/wiki)
 * [Installation](https://github.com/ASangarin/Breaker/wiki/Installation)
 * [Configuration](https://github.com/ASangarin/Breaker/wiki/Configuration)
-* [Important Information)(https://github.com/ASangarin/Breaker/wiki/Important_Information)
+* [Important Information](https://github.com/ASangarin/Breaker/wiki/Important_Information)
 ### [States](https://github.com/ASangarin/Breaker/wiki/States)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
 ### [API](https://github.com/ASangarin/Breaker/wiki/API)
