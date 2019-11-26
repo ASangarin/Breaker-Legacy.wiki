@@ -19,4 +19,4 @@
 * **MMOCore -** [GiveEXP](https://github.com/ASangarin/Breaker/wiki/GiveEXP-Trigger) | [Restore](https://github.com/ASangarin/Breaker/wiki/Restore-Trigger)
 ### [API](https://github.com/ASangarin/Breaker/wiki/API)
 * [Custom States & Triggers](Custom-States-&-Triggers)
-* [Systems](https://github.com/ASangarin/Breaker/wiki/Systems)
+* [Custom Systems](https://github.com/ASangarin/Breaker/wiki/Systems)
