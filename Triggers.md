@@ -15,7 +15,7 @@ fire | Sets the player on fire
 potion | Applies a potion effect to the player
 
 ## List of Triggers from External Plugins
-### List of Triggers (MMOCore)
+### **MMOCore** Triggers
 Config Name | Description
 ------------ | -------------
 giveexp | Gives a given value of profession xp to player
