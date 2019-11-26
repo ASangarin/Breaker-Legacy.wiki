@@ -22,5 +22,11 @@ DATABASE-NAME: #please refer to systems
 ```
 
 ## Break Systems
+Breaker works by including different systems for detecting different blocks. These systems also define how to name your entries in the .yml files inside the `blockconfigs` folder. (check `DATABASE-NAME` in the example structure.)
+The current systems available are:
+- ### Material
+The material system lets you input basic Spigot material names. Breaker will then assign your configuration to the Spigot material listed. (So, if you use “STONE” every stone block will follow the given configuration.)
+- ### MI Custom Blocks (Requires [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/))
+The MI Custom Block system lets you input “mmoitems-*” (replace * with the id of the custom block) and the configuration will be bound to the referenced custom block ONLY.
 ## Break States
 ## Break Triggers
