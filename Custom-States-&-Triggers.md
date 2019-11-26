@@ -1,1 +1,1 @@
-# How to implement your own states/triggers
+## How to implement your own States/Triggers
