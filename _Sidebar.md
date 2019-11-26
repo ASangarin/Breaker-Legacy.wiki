@@ -7,5 +7,5 @@
 ### [States](https://github.com/ASangarin/Breaker/wiki/States)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
 ### [API](https://github.com/ASangarin/Breaker/wiki/API)
-* [Custom States/Triggers](https://github.com/ASangarin/Breaker/wiki/Custom_States_Triggers)
+* [Custom States & Triggers](Custom-States-&-Triggers)
 * [Systems](https://github.com/ASangarin/Breaker/wiki/Systems)
