@@ -1,1 +1,1 @@
-## Configuring Breaker:
+## Understanding the Configuration:
