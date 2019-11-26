@@ -11,3 +11,8 @@ For Breaker to function properly, it utilizes the Mining Fatigue potion effect, 
 - **Unsupported Blocks:**
 Due to the nature of Minecraft, every block with a hardness of 0 can't be changed.
 These blocks include: Most Plants, Redstone, Tripwire (Hooks), TNT, etc.
+
+- **Commands and Permissions:**
+There is (by default) only one permission node in Breaker.
+`breaker.admin` gives access to all admin related features of Breaker.
+All commands are sub-categorized under `/breaker`
