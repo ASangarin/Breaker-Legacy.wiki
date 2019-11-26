@@ -9,5 +9,5 @@ Config Arg. | Description
 `enchantment` | The enchantment id to look for (check link for a list of ids)
 `level` | (Optional) Minimum level needed for the state to activate
 
-**Enchantment Names** 
+**Enchantment Names**  
 https://mineblocks.com/1/wiki/?title=Enchanting#Commands
