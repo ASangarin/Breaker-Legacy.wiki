@@ -29,4 +29,23 @@ The material system lets you input basic Spigot material names. Breaker will the
 - ### MI Custom Blocks (Requires [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/))
 The MI Custom Block system lets you input “mmoitems-*” (replace * with the id of the custom block) and the configuration will be bound to the referenced custom block ONLY.
 ## Break States
+Every block has a `min-hardness` value and a `max-hardness` value.
+When a player starts breaking a block
 ## Break Triggers
+Want certain things to happen once a player starts breaking a block? Set them on fire, maybe? (I know you want to.)  
+Well it's possible using Breakers trigger system. It's configured much like the states, however there are 5 different [types of triggers](https://github.com/ASangarin/Breaker/wiki/Triggers#list-of-trigger-types).
+```YML
+#example structure of triggers
+#this goes next to “states” under the base configuration
+triggers:
+  on-start: #runs when starting to break a block
+    triggers…
+  on-mine: #runs TEN times during a player breaking the block
+    triggers…
+  on-abort: #runs when a player forcefully stops breaking a block
+    triggers…
+  on-finish: #runs when a player successfully breaks a block
+    triggers…
+  on-stop: #runs when a block is no longer being broken. finished or not
+    triggers…
+```
