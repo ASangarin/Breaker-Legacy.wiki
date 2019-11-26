@@ -7,11 +7,11 @@
 ### [States](https://github.com/ASangarin/Breaker/wiki/States)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
-* [**External Plugin States**](https://github.com/ASangarin/Breaker/wiki/States)
+* [**External Plugin States**](https://github.com/ASangarin/Breaker/wiki/States#list-of-states-from-external-plugins)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
-* [**External Plugin Triggers**](https://github.com/ASangarin/Breaker/wiki/Triggers)
+* [**External Plugin Triggers**](https://github.com/ASangarin/Breaker/wiki/Triggers#list-of-triggers-from-external-plugins)
 
 ### [API](https://github.com/ASangarin/Breaker/wiki/API)
 * [Custom States & Triggers](Custom-States-&-Triggers)
