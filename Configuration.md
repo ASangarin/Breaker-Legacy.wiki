@@ -31,6 +31,9 @@ The MI Custom Block system lets you input “mmoitems-*” (replace * with the i
 ## Break States
 Every block has a `min-hardness` value and a `max-hardness` value.
 When a player starts breaking a block
+
+_wip_
+
 ## Break Triggers
 Want certain things to happen once a player starts breaking a block? Set them on fire, maybe?  
 Well it's possible using Breakers trigger system. It's configured much like the states, however there are 5 different [types of triggers](https://github.com/ASangarin/Breaker/wiki/Triggers#list-of-trigger-types).
