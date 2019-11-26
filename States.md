@@ -13,16 +13,16 @@ raining | Activates if it is currently raining
 world | Activates if the current world name corresponds to given world name
 
 ## List of States from External Plugins
-### List of States (MMOItems)
+### MMOItems States
 Config Name | Description
 ------------ | -------------
 mmoitem | Activates if current item corresponds to given MMOItem or stat
-### List of States (MMOCore)
+### MMOCore States
 Config Name | Description
 ------------ | -------------
 profession | Activates if players profession level meets the given level
 resource | Activates if players mana/stamina/stellium is above given value
-### List of States (WorldGuard)
+### WorldGuard States
 Config Name | Description
 ------------ | -------------
 region | Activates if block is in given region
