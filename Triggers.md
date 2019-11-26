@@ -13,13 +13,13 @@ Type Name | Description
 ## List of Triggers
 Config Name | Description
 ------------ | -------------
-command | Runs a command
-fire | Sets the player on fire
-potion | Applies a potion effect to the player
+[command](https://github.com/ASangarin/Breaker/wiki/Command-Trigger) | Runs a command
+[fire](https://github.com/ASangarin/Breaker/wiki/Fire-Trigger) | Sets the player on fire
+[potion](https://github.com/ASangarin/Breaker/wiki/Potion-Trigger) | Applies a potion effect to the player
 
 ## List of Triggers from External Plugins
 ### [MMOCore](https://www.spigotmc.org/resources/mmocore.70575/) Triggers
 Config Name | Description
 ------------ | -------------
-giveexp | Gives a given value of profession xp to player
-restore | Restores a given value of mana/stamina/stellium
+[giveexp](https://github.com/ASangarin/Breaker/wiki/GiveEXP-Trigger) | Gives a given value of profession xp to player
+[restore](https://github.com/ASangarin/Breaker/wiki/Restore-Trigger) | Restores a given value of mana/stamina/stellium
