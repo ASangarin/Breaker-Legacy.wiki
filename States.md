@@ -16,17 +16,17 @@ raining | Activates if it is currently raining
 world | Activates if the current world name corresponds to given world name
 
 ## List of States from External Plugins
-### MMOItems States
+### [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) States
 Config Name | Description
 ------------ | -------------
 mmoitem | Activates if current item corresponds to given MMOItem or stat
-### MMOCore States
+### [MMOCore](https://www.spigotmc.org/resources/mmocore.70575/) States
 Config Name | Description
 ------------ | -------------
 class | Activates if the player has the given class
 profession | Activates if players profession (or class) level meets the given level
 resource | Activates if players mana/stamina/stellium is above given value
-### WorldGuard States
+### [WorldGuard](https://dev.bukkit.org/projects/worldguard) States
 Config Name | Description
 ------------ | -------------
 region | Activates if block is in given region
