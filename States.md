@@ -4,7 +4,7 @@ Configuration Name | Description
 enchant | Activates if current item has minimum level of given enchantment
 experience | Activates if the player has enough total EXP or levels.
 inair | Activates if the player is currently airborne
-potion | Activates if player is currently under the given potion effect  (and given amplifier)
+potion | Activates if player is currently under the given potion effect (and amplifier)
 sneaking | Activates if player is currently sneaking
 time | Activates if current time is within given values
 tool | Activates if current item material corresponds to given value
