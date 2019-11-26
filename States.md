@@ -4,29 +4,29 @@ See [Configuration](https://github.com/ASangarin/Breaker/wiki/Configuration#brea
 ## List of States
 Config Name | Description
 ------------ | -------------
-enchant | Activates if current item has minimum level of given enchantment
-experience | Activates if the player has enough total EXP or levels.
-inair | Activates if the player is currently airborne
-potion | Activates if player is currently under the given potion effect (and amplifier)
-sneaking | Activates if player is currently sneaking
-time | Activates if current time is within given values
-tool | Activates if current item material corresponds to given value
-inwater | Activates if player is currently swimming
-raining | Activates if it is currently raining
-world | Activates if the current world name corresponds to given world name
+[enchant](https://github.com/ASangarin/Breaker/wiki/Enchant-State) | Activates if current item has minimum level of given enchantment
+[experience](https://github.com/ASangarin/Breaker/wiki/Experience-State) | Activates if the player has enough total EXP or levels.
+[inair](https://github.com/ASangarin/Breaker/wiki/InAir-State) | Activates if the player is currently airborne
+[potion](https://github.com/ASangarin/Breaker/wiki/Potion-State) | Activates if player is currently under the given potion effect (and amplifier)
+[sneaking](https://github.com/ASangarin/Breaker/wiki/Sneaking-State) | Activates if player is currently sneaking
+[time](https://github.com/ASangarin/Breaker/wiki/Time-State) | Activates if current time is within given values
+[tool](https://github.com/ASangarin/Breaker/wiki/Tool-State) | Activates if current item material corresponds to given value
+[inwater](https://github.com/ASangarin/Breaker/wiki/InWater-State) | Activates if player is currently swimming
+[raining](https://github.com/ASangarin/Breaker/wiki/Raining-State) | Activates if it is currently raining
+[world](https://github.com/ASangarin/Breaker/wiki/World-State) | Activates if the current world name corresponds to given world name
 
 ## List of States from External Plugins
 ### [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) States
 Config Name | Description
 ------------ | -------------
-mmoitem | Activates if current item corresponds to given MMOItem or stat
+[mmoitem](https://github.com/ASangarin/Breaker/wiki/MMOItem-State) | Activates if current item corresponds to given MMOItem or stat
 ### [MMOCore](https://www.spigotmc.org/resources/mmocore.70575/) States
 Config Name | Description
 ------------ | -------------
-class | Activates if the player has the given class
-profession | Activates if players profession (or class) level meets the given level
-resource | Activates if players mana/stamina/stellium is above given value
+[class](https://github.com/ASangarin/Breaker/wiki/Class-State) | Activates if the player has the given class
+[profession](https://github.com/ASangarin/Breaker/wiki/Profession-State) | Activates if players profession (or class) level meets the given level
+[resource](https://github.com/ASangarin/Breaker/wiki/Resource-State) | Activates if players mana/stamina/stellium is above given value
 ### [WorldGuard](https://dev.bukkit.org/projects/worldguard) States
 Config Name | Description
 ------------ | -------------
-region | Activates if block is in given region
+[region](https://github.com/ASangarin/Breaker/wiki/Region-State) | Activates if block is in given region
