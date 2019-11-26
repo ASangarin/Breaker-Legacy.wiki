@@ -1,7 +1,7 @@
 ## READ ME!
 
 - **The Breaker System:**  
-The breaking system for blocks when configured using Breaker is a custom system written using packets. This means that weird bugs WILL happen from time to time and it is not expected to work 100% as expected.
+The breaking system (for blocks that are configured by Breaker) is a custom system written using packets. This means that weird bugs WILL happen from time to time and it is not expected to work 100% as expected.
 
 - **Incompatibilities:**  
 Breaker should be compatible with most plugins, however there is one Minecraft feature which does not work well with Breaker.
