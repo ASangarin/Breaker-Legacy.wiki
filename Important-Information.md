@@ -1,0 +1,9 @@
+# IMPORTANT!
+
+- The Breaker System:
+The breaking system for blocks when configured using Breaker is a custom system written using packets. This means that weird bugs WILL happen from time to time and it is not expected to work 100% as expected.
+
+- Incompatibilities:
+Breaker should be compatible with most plugins, however there is one Minecraft feature which does not work well with Breaker.
+For Breaker to function properly, it utilizes the Mining Fatigue potion effect, meaning that players can easily get rid of any Mining Fatigue by simply hitting a block with a Breaker configuration. This can't be avoided as Breaker is dependent on the potion effect at all times.
+(Small information for the curious, the only place in vanilla where the Mining Fatigue effect is applied is when a player is approaching an Ocean Monument or attacked by an Elder Guardian's default attack.)
