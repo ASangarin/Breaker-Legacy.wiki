@@ -6,11 +6,15 @@ Breaker is a simple, yet powerful premium plugin (8€) which lets you set block
 
 **Get Breaker at [SpigotMC](https://www.spigotmc.org/resources/breaker/).**
 
-### Quick Links:
+### Common Wiki Links:
 - [Installation](https://github.com/ASangarin/Breaker/wiki/)
+- [Configuration](https://github.com/ASangarin/Breaker/wiki/)
 - [States](https://github.com/ASangarin/Breaker/wiki/)
 - [Triggers](https://github.com/ASangarin/Breaker/wiki/)
 - [Important Information](https://github.com/ASangarin/Breaker/wiki/)
+### Quick Links:
+- [Spigot Page](https://www.spigotmc.org/resources/breaker/)
 - [Progress Trello](https://trello.com/b/3EEKznhn/arias-plugins)
+- [Discord Server](https://discord.gg/WatwDAb)
 
 ***
