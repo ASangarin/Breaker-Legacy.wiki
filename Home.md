@@ -4,7 +4,7 @@
 ### What is Breaker?
 Breaker is a simple, yet powerful premium plugin (8€) which lets you set block-break speeds for ANY Minecraft block to whatever you'd like. Want to mine Obsidian quicker? Breaker. Want to make certain wood types harder than others? Breaker can do it.
 
-**Get Breaker at [SpigotMC](https://www.spigotmc.org/resources/breaker/).**
+**Get Breaker at [SpigotMC](https://www.spigotmc.org/resources/breaker-configurable-breaking-speeds.73018/).**
 
 ### Common Wiki Links:
 - [Installation](https://github.com/ASangarin/Breaker/wiki/Installation)
@@ -14,7 +14,7 @@ Breaker is a simple, yet powerful premium plugin (8€) which lets you set block
 - [Important Information](https://github.com/ASangarin/Breaker/wiki/Important-Information)
 - [API](https://github.com/ASangarin/Breaker/wiki/API) (WIP)
 ### Quick Links:
-- [Spigot Page](https://www.spigotmc.org/resources/breaker/)
+- [Spigot Page](https://www.spigotmc.org/resources/breaker-configurable-breaking-speeds.73018/)
 - [Progress Trello](https://trello.com/b/3EEKznhn/arias-plugins)
 - [Discord Server](https://discord.gg/WatwDAb)
 
