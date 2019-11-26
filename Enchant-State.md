@@ -7,7 +7,7 @@ Config Arg. | Description
 ------------ | -------------
 `hardness` | The hardness to subtract from `max-hardness`
 `enchantment` | The enchantment id to look for (check link for a list of ids)
-**Optional** | ** **
+  **Optional** |
 `level` | Minimum level needed for the state to activate
 
 ##Enchantment Names
