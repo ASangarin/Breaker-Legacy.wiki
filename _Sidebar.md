@@ -15,9 +15,9 @@
 * **WorldGuard -** [Region](https://github.com/ASangarin/Breaker/wiki/Region-State)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
-* [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
-* [**External Plugin Triggers**](https://github.com/ASangarin/Breaker/wiki/Triggers#list-of-triggers-from-external-plugins)
-
+* [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)  
+[**External Plugin Triggers**](https://github.com/ASangarin/Breaker/wiki/Triggers#list-of-triggers-from-external-plugins)
+* **MMOCore -** [GiveEXP](https://github.com/ASangarin/Breaker/wiki/GiveEXP-Trigger) | [Restore](https://github.com/ASangarin/Breaker/wiki/Restore-Trigger)
 ### [API](https://github.com/ASangarin/Breaker/wiki/API)
 * [Custom States & Triggers](Custom-States-&-Triggers)
 * [Systems](https://github.com/ASangarin/Breaker/wiki/Systems)
