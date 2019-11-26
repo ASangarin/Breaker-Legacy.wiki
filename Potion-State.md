@@ -1,6 +1,6 @@
 ## Feature
-Activates state if player is using an item with given enchantment.  
-(And with the minimum level set)
+Activates state if player has given potion effect  
+(And with the minimum amplifier set)
 
 ## Arguments
 Config Arg. | Description
