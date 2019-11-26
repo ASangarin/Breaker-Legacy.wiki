@@ -23,7 +23,8 @@ mmoitem | Activates if current item corresponds to given MMOItem or stat
 ### MMOCore States
 Config Name | Description
 ------------ | -------------
-profession | Activates if players profession level meets the given level
+class | Activates if the player has the given class
+profession | Activates if players profession (or class) level meets the given level
 resource | Activates if players mana/stamina/stellium is above given value
 ### WorldGuard States
 Config Name | Description
