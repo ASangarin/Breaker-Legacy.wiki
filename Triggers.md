@@ -1,3 +1,6 @@
+Don't know how to use Triggers?
+See [Configuration](https://github.com/ASangarin/Breaker/wiki/Configuration#break-triggers)!
+
 ## List of Trigger Types
 Type Name | Description
 ------------ | -------------
