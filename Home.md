@@ -11,5 +11,6 @@ Breaker is a simple, yet powerful premium plugin (8€) which lets you set block
 - [States](https://github.com/ASangarin/Breaker/wiki/)
 - [Triggers](https://github.com/ASangarin/Breaker/wiki/)
 - [Important Information](https://github.com/ASangarin/Breaker/wiki/)
+- [Progress Trello](https://trello.com/b/3EEKznhn/arias-plugins)
 
 ***
