@@ -1,4 +1,4 @@
-# IMPORTANT!
+## READ ME!
 
 - The Breaker System:
 The breaking system for blocks when configured using Breaker is a custom system written using packets. This means that weird bugs WILL happen from time to time and it is not expected to work 100% as expected.
