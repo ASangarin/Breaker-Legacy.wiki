@@ -1,3 +1,6 @@
+Don't know how to use States?
+See [Configuration](https://github.com/ASangarin/Breaker/wiki/Configuration#break-states)!
+
 ## List of States
 Config Name | Description
 ------------ | -------------
