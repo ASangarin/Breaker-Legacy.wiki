@@ -7,13 +7,15 @@
 ### [States](https://github.com/ASangarin/Breaker/wiki/States)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
- #### [States (Other Plugins)](https://github.com/ASangarin/Breaker/wiki/States)
+
+(States from External Plugins:)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
- #### [Triggers (Other Plugins)](https://github.com/ASangarin/Breaker/wiki/Triggers)
+
+(Triggers from External Plugins:)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 * [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t) | [Test](https://github.com/ASangarin/Breaker/wiki/t)
 ### [API](https://github.com/ASangarin/Breaker/wiki/API)
