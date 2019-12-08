@@ -9,16 +9,20 @@ DATABASE-NAME: #please refer to systems
   max-hardness: 50
   min-hardness: 10
   states: #please refer to states
-    statename1:
-      stateargs1: “example”
-    statename2:
-      stateargs2: “example”
+    undefined-state-name-1: #can be anything really
+      type: "example"
+      stateargs1: "example"
+    undefined-state-name-2: #can be anything really
+      type: "example"
+      stateargs2: "example"
   triggers: #please refer to triggers
     on-mine:
-      triggername1:
-        triggerargs1: “example”
-      triggername2:
-        triggerargs2: “example”
+      undefined-trigger-name-1: #can be anything really
+        type: "example"
+        triggerargs1: "example"
+      undefined-trigger-name-2: #can be anything really
+        type: "example"
+        triggerargs2: "example"
 ```
 
 ## Break Systems
