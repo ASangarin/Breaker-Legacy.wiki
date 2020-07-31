@@ -32,6 +32,9 @@ The current systems available are:
 The material system lets you input basic Spigot material names. Breaker will then assign your configuration to the Spigot material listed. (So, if you use “STONE” every stone block will follow the given configuration.)
 - ### MI Custom Blocks (Requires [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/))
 The MI Custom Block system lets you input “mmoitems-*” (replace * with the id of the custom block) and the configuration will be bound to the referenced custom block ONLY.
+- ### Skull
+The skull system lets you input “skull-*” (replace * with the value of the skull texture) and the configuration
+will be bound to any player head with the same value. Useful for making custom ores using player heads.
 ## Break States
 Every block has a `min-hardness` value and a `max-hardness` value which determines how long it will take to mine the block when no criteria are met and how the fastest breaking speed possible for the given block.  
 When a player starts breaking a block it will automatically use the `max-hardness` as the breaking time, but with states you can configure different conditions to be met for the breaking speed to decrease. Each state takes different variables so it's recommended to read the page of the state you're going to use.
