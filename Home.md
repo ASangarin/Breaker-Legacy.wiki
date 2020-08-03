@@ -16,6 +16,6 @@ Breaker is a simple, yet powerful premium plugin (8€) which lets you set block
 ### Quick Links:
 - [Spigot Page](https://www.spigotmc.org/resources/breaker-configurable-breaking-speeds.73018/)
 - [Progress Trello](https://trello.com/b/3EEKznhn/arias-plugins)
-- [Discord Server](https://discord.gg/WatwDAb)
+- [Discord Server](https://discord.gg/K3tqXfT)
 
 ***
