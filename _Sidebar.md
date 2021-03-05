@@ -10,7 +10,7 @@
 * [Tool](https://github.com/ASangarin/Breaker/wiki/Tool-State) | [InWater](https://github.com/ASangarin/Breaker/wiki/InWater-State) | [Raining](https://github.com/ASangarin/Breaker/wiki/Raining-State)
 * [World](https://github.com/ASangarin/Breaker/wiki/World-State)  
 [**External Plugin States**](https://github.com/ASangarin/Breaker/wiki/States#list-of-states-from-external-plugins)
-* **MMOItems -** [MMOItem](https://github.com/ASangarin/Breaker/wiki/MMOItem-State)
+* **MMOItems -** [MMOItem](https://github.com/ASangarin/Breaker/wiki/MMOItem-State) | [MMOStat](https://github.com/ASangarin/Breaker/wiki/MMOStat-State)
 * **MMOCore -** [Profession](https://github.com/ASangarin/Breaker/wiki/Profession-State) | [Class](https://github.com/ASangarin/Breaker/wiki/Class-State) | [Resource](https://github.com/ASangarin/Breaker/wiki/Resource-State)
 * **WorldGuard -** [Region](https://github.com/ASangarin/Breaker/wiki/Region-State)
 ### [Triggers](https://github.com/ASangarin/Breaker/wiki/Triggers)
