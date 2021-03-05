@@ -20,6 +20,7 @@ Config Name | Description
 Config Name | Description
 ------------ | -------------
 [mmoitem](https://github.com/ASangarin/Breaker/wiki/MMOItem-State) | Activates if current item corresponds to given MMOItem or stat
+[mmostat](https://github.com/ASangarin/Breaker/wiki/MMOStat-State) | Activates if the players stat total is above or equal to given value
 ### [MMOCore](https://www.spigotmc.org/resources/mmocore.70575/) States
 Config Name | Description
 ------------ | -------------
