@@ -41,7 +41,7 @@ When a player starts breaking a block it will automatically use the `max-hardnes
 
 ## Break Triggers
 Want certain things to happen once a player starts breaking a block? Set them on fire, maybe?  
-Well it's possible using Breakers trigger system. It's configured much like the states, however there are 5 different [types of triggers](https://github.com/ASangarin/Breaker/wiki/Triggers#list-of-trigger-types).
+Well it's possible using Breakers trigger system. It's configured much like the states, however there are 5 different [types of triggers](https://github.com/ASangarin/Breaker-Legacy/wiki/Triggers#list-of-trigger-types).
 ```YML
 #example structure of triggers
 #this goes next to “states” under the base configuration
