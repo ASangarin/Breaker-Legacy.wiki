@@ -1,6 +1,5 @@
 # THIS IS THE LEGACY VERSION OF THE BREAKER WIKI! FOR THE UPDATED, BREAKER 2.0 WIKI, PLEASE [GO HERE](https://github.com/ASangarin/Breaker/wiki)!
 
-***
 ## **Welcome to the Breaker wiki!**
 
 ### What is Breaker?
